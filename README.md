@@ -139,22 +139,7 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YiJiu-Li&layout=compact&langs_count=8&theme=tokyonight"/>
 
   <!-- GITHUB_STATS_START -->
-<div align="center">
-  <table>
-    <tr>
-      <td><b>📂 公开仓库</b></td>
-      <td><b>👥 关注者</b></td>
-      <td><b>👀 关注中</b></td>
-      <td><b>📅 加入时间</b></td>
-    </tr>
-    <tr>
-      <td>28</td>
-      <td>10</td>
-      <td>10</td>
-      <td>2017-06-14</td>
-    </tr>
-  </table>
-</div>
+暂无统计数据
 <!-- GITHUB_STATS_END -->
 </div>
 
@@ -196,16 +181,12 @@
 
 ## ⭐ 我最近加星的仓库
 <!-- RECENT_STARS_START -->
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) - DeepSeek Harness: Everything is a Plugin. (⭐ 293137)
-- [pascalorg/editor](https://github.com/pascalorg/editor) - Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI. (⭐ 26143)
-- [wy51ai/floorplan-3d](https://github.com/wy51ai/floorplan-3d) - 无描述 (⭐ 4211)
+最近没有加星任何仓库
 <!-- RECENT_STARS_END -->
 
 ## 🔄 最近活动
 <!-- RECENT_ACTIVITY_START -->
-- [YiJiu-Li](https://github.com/YiJiu-Li/YiJiu-Li) - 自动更新个人主页信息 (2026-12-10)
-- [xhs-assistant](https://github.com/YiJiu-Li/xhs-assistant) - feat: 预发布整理 — 清理死代码、补全认证/配额/内容守护模块、更新文档 (2026-04-21)
-- [Unity-Versions](https://github.com/YiJiu-Li/Unity-Versions) - 更新 Versions.html 文件 (2025-04-23)
+最近没有公开活动
 <!-- RECENT_ACTIVITY_END -->
 
 ## 🔄 最后更新
