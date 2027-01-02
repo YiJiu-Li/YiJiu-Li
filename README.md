@@ -139,22 +139,7 @@
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YiJiu-Li&layout=compact&langs_count=8&theme=tokyonight"/>
 
   <!-- GITHUB_STATS_START -->
-<div align="center">
-  <table>
-    <tr>
-      <td><b>📂 公开仓库</b></td>
-      <td><b>👥 关注者</b></td>
-      <td><b>👀 关注中</b></td>
-      <td><b>📅 加入时间</b></td>
-    </tr>
-    <tr>
-      <td>28</td>
-      <td>10</td>
-      <td>10</td>
-      <td>2017-06-14</td>
-    </tr>
-  </table>
-</div>
+暂无统计数据
 <!-- GITHUB_STATS_END -->
 </div>
 
@@ -196,16 +181,12 @@
 
 ## ⭐ 我最近加星的仓库
 <!-- RECENT_STARS_START -->
-- [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) - Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven technologies. The solution offers an industry-leading application interface, and serves as the foundation for multiple commercial products. (⭐ 29542)
-- [VaneAi888/vane-gpt-image-skills](https://github.com/VaneAi888/vane-gpt-image-skills) - GPT Image 2.6 好玩又能用的开源玩法合集，持续更新 (⭐ 2945)
-- [the-shop/mitnc](https://github.com/the-shop/mitnc) - MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating (⭐ 26668)
+最近没有加星任何仓库
 <!-- RECENT_STARS_END -->
 
 ## 🔄 最近活动
 <!-- RECENT_ACTIVITY_START -->
-- [YiJiu-Li](https://github.com/YiJiu-Li/YiJiu-Li) - 自动更新个人主页信息 (2026-12-31)
-- [xhs-assistant](https://github.com/YiJiu-Li/xhs-assistant) - feat: 预发布整理 — 清理死代码、补全认证/配额/内容守护模块、更新文档 (2026-04-21)
-- [Unity-Versions](https://github.com/YiJiu-Li/Unity-Versions) - 更新 Versions.html 文件 (2025-04-23)
+最近没有公开活动
 <!-- RECENT_ACTIVITY_END -->
 
 ## 🔄 最后更新
